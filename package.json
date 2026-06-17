@@ -1,0 +1,20 @@
+{
+  "name": "nas-deskdock",
+  "version": "1.0.0-alpha",
+  "main": "./src/main/main.js",
+  "scripts": {
+    "dev": "vite",
+    "electron": "electron .",
+    "start": "concurrently \"npm run dev\" \"electron .\""
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "electron": "^30.5.1",
+    "tailwindcss": "^3.4.19",
+    "vite": "^5.4.21"
+  }
+}
